@@ -3,7 +3,7 @@
 ---
 
 ## 🌟 About Me
-Pursuing Master's in Web and Data Science program @ University of Koblenz. Computer Engineering Graduate with strong interests in Data Analytics/Engineering, AI, and Machine Learning.
+Pursuing MSc Web and Data Science program @ University of Koblenz. Computer Engineering Graduate with a strong interest in Werkstudent/Internship roles in Business Reporting & Data Analytics, ML Engineer.
 
 - 🛠️ Core Focus: **Building scalable ETL pipelines, optimizing databases, and crafting interactive dashboards using Python, SQL, and modern BI tools**
 - 💡 Passionate about turning **data into actionable insights & data visualization for business intelligence**
